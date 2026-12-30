@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # LocalConvert Studio
 
 One private, local-first file workshop in the browser. LocalConvert Studio combines three tools that used to live apart:
@@ -175,6 +174,3 @@ Most dependencies are permissive: MIT (React, React Router, Zustand, pdf-lib, JS
 If your distribution must contain only permissive licenses, remove the audio/video features (FFmpeg core) and RAR extraction (UnRAR wasm) from your build. Everything else stays under permissive terms.
 
 See the in-app Privacy & licenses page (`/privacy`) for the same table, and each package's own LICENSE file for exact terms.
-=======
-# local-convert
->>>>>>> a25de39e041dd5b99a40d99c13a0353299f356b7
